@@ -11,5 +11,6 @@ Django 启动了模板缓存。
             ],`
 ###原因
 默认情况下，settings.py文件中的DEBUG设置为True(开发模式)时不会进行缓存模板。但是在生产模式下(即DEBUG=False)，Django启用了模板缓存。因为需要重启服务器以重新加载模板。
-###扩展
+
+### 扩展
 https://docs.djangoproject.com/en/2.1/ref/templates/api/#template-loaders
